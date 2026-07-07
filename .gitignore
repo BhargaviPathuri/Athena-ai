@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# Uploaded files
+uploads/*
+
+# Database (optional)
+# data/company.db
+
+# Mac
+.DS_Store
